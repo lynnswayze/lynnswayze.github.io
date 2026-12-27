@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   title: 'Lynn M. Swayze',
   description: 'Messaging Strategist + Political Theorist',
   author: 'Lynn M. Swayze',
-  url: 'https://lynnswayze.github.io/technological-transit/',
+  url: 'https://lynnswayze.github.io',
   /**
    * IANA time zone for post dates, e.g. 'America/New_York' or 'Asia/Taipei'. Leave undefined to use
    * the build machine's time zone. Set it if your local and deploy machines differ, so dates do not
