@@ -5,7 +5,7 @@ As a Political Theorist, I specialize in the intersection between political ideo
 
 ## What I'm Up to Right Now
 
-I'm currently finishing my **Bachelor of Arts in Poligical Science and History** from the University of Maine at Presque Isle. I expect to graduate Spring 2027. I'm also working with the **Socialist Party of Indiana** and the **CultureCraft Wisdom School.** 
+I'm currently finishing my **Bachelor of Arts in Poligical Science and History** from the University of Maine at Presque Isle. I expect to graduate Spring 2027. 
 
 ### Current Reading: 
 
