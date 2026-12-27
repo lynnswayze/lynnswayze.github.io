@@ -29,14 +29,13 @@ export const DEFAULT_AVATAR = IMAGES.defaultAvatar;
 export const AUTHOR = {
   name: 'Lynn M. Swayze',
   role: 'Strategist · USA',
-  bio: 'Growth Strategist for Ethical Brands & Political Theorist.',
+  bio: 'Messaging Strategist + Political Theorist',
   avatar: IMAGES.defaultAvatar,
   links: {
     github: 'https://lynnswayze.github.com',
     x: '',
     email: 'mailto:lynn@lynnswayze.com',
     rss: '/rss.xml',
-    youtube: 'https://youtube.com/@lynnswayze'
   },
 } as const;
 
