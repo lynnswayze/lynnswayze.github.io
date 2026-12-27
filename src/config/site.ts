@@ -29,7 +29,7 @@ export const DEFAULT_AVATAR = IMAGES.defaultAvatar;
 export const AUTHOR = {
   name: 'Lynn M. Swayze',
   role: 'Strategist · USA',
-  bio: 'Messaging Strategist + Political Theorist',
+  bio: 'Digital Garden for Strategist Lynn M. Swayze',
   avatar: IMAGES.defaultAvatar,
   links: {
     github: 'https://lynnswayze.github.com',
