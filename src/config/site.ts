@@ -27,14 +27,14 @@ export const DEFAULT_AVATAR = IMAGES.defaultAvatar;
 
 // Author block. Leave a link empty ('') to hide it.
 export const AUTHOR = {
-  name: 'Your Name',
-  role: 'Software Engineer · Somewhere',
-  bio: 'Writing about the things I build and learn.',
+  name: 'Lynn M. Swayze',
+  role: 'Strategist · USA',
+  bio: 'Growth Strategist for Ethical Brands & Political Theorist.',
   avatar: IMAGES.defaultAvatar,
   links: {
-    github: 'https://github.com',
+    github: 'https://lynnswayze.github.com',
     x: '',
-    email: 'mailto:you@example.com',
+    email: 'mailto:lynn@lynnswayze.com',
     rss: '/rss.xml',
   },
 } as const;
@@ -51,7 +51,7 @@ export const FOOTER: {
   showCredit: boolean;
 } = {
   owner: SITE_CONFIG.author,
-  startYear: undefined,
+  startYear: 2026,
   license: { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
   showCredit: false,
 };
@@ -76,6 +76,7 @@ export const SITE_SERIES: readonly string[] = ['Getting-Started'];
 
 /** Every tag a post may use. Add a tag here before using it in a post; a test enforces this. */
 export const ALLOWED_TAGS = {
-  tech: ['Astro', 'Markdown', 'CSS', 'TypeScript'],
-  topic: ['Getting-Started', 'Code-Blocks', 'Math', 'Images', 'Design-Tokens', 'CJK', 'i18n', 'Deployment', 'Drafts'],
+  ideas: ['Capitalism','Socialism','Marxism','Neoliberalism','Market Fundamentalism','Postliberalism','Liberalism','Propaganda'],
+  topic: ['Marketing','Ethical Growth','Political Theory', 'Philosophy','Public Policy','Note-taking','Analog','Indie-web','Typewriters','Graduate School','Language Learning'],
+  type: ['note', 'review', 'now', 'quote', 'review', 'photo', 'commentary', 'essay', 'link'],
 } as const;
