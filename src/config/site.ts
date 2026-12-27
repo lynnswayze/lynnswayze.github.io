@@ -36,6 +36,7 @@ export const AUTHOR = {
     x: '',
     email: 'mailto:lynn@lynnswayze.com',
     rss: '/rss.xml',
+    youtube: 'https://youtube.com/@lynnswayze'
   },
 } as const;
 
