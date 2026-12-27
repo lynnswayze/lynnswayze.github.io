@@ -1,0 +1,78 @@
+// Site configuration: edit this file to make the theme yours.
+export const SITE_CONFIG = {
+  title: 'Chapter',
+  description: 'A three-column Astro theme for long-form technical posts and series.',
+  author: 'Your Name',
+  url: 'https://example.com',
+  /**
+   * IANA time zone for post dates, e.g. 'America/New_York' or 'Asia/Taipei'. Leave undefined to use
+   * the build machine's time zone. Set it if your local and deploy machines differ, so dates do not
+   * shift by a day.
+   */
+  timeZone: undefined as string | undefined,
+} as const;
+
+// Default images (files in public/)
+export const IMAGES = {
+  /** Fallback social card for pages without a cover image. */
+  defaultBlog: '/og-default.png',
+  defaultAvatar: '/avatar.svg',
+} as const;
+
+// Legacy exports for backward compatibility
+export const SITE_TITLE = SITE_CONFIG.title;
+export const SITE_DESCRIPTION = SITE_CONFIG.description;
+export const DEFAULT_BLOG_IMAGE = IMAGES.defaultBlog;
+export const DEFAULT_AVATAR = IMAGES.defaultAvatar;
+
+// Author block. Leave a link empty ('') to hide it.
+export const AUTHOR = {
+  name: 'Your Name',
+  role: 'Software Engineer · Somewhere',
+  bio: 'Writing about the things I build and learn.',
+  avatar: IMAGES.defaultAvatar,
+  links: {
+    github: 'https://github.com',
+    x: '',
+    email: 'mailto:you@example.com',
+    rss: '/rss.xml',
+  },
+} as const;
+
+// Site footer.
+export const FOOTER: {
+  /** Name after the ©. */
+  owner: string;
+  /** First year of the site, shown as "2021–2026". Leave undefined to show only the current year. */
+  startYear?: number;
+  /** License for your posts, shown on the right. Set to null to hide it. */
+  license: { name: string; url: string } | null;
+  /** Show "Built with Astro & Chapter". */
+  showCredit: boolean;
+} = {
+  owner: SITE_CONFIG.author,
+  startYear: undefined,
+  license: { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+  showCredit: true,
+};
+
+/**
+ * Archive overview: posts grouped into themes for the yearly chart. Each theme matches one of
+ * the five post categories, so every post lands in exactly the theme named after its category
+ * (posts outside these categories would be counted under "Other"; the tags test forbids them).
+ * Order is also the chart's colour slot order (keep it; it is part of the colour-blind safety).
+ */
+export const ARCHIVE_THEMES: readonly { name: string; tags?: readonly string[]; categories?: readonly string[] }[] = [
+  { name: 'Guides', categories: ['Guides'] },
+  { name: 'Writing', categories: ['Writing'] },
+  { name: 'Customization', categories: ['Customization'] },
+];
+
+/** Tags treated as article series, in priority order. */
+export const SITE_SERIES: readonly string[] = ['Getting-Started'];
+
+/** Every tag a post may use. Add a tag here before using it in a post; a test enforces this. */
+export const ALLOWED_TAGS = {
+  tech: ['Astro', 'Markdown', 'CSS', 'TypeScript'],
+  topic: ['Getting-Started', 'Code-Blocks', 'Math', 'Images', 'Design-Tokens', 'CJK', 'i18n', 'Deployment', 'Drafts'],
+} as const;
