@@ -1,8 +1,8 @@
 // Site configuration: edit this file to make the theme yours.
 export const SITE_CONFIG = {
-  title: 'Chapter',
-  description: 'A three-column Astro theme for long-form technical posts and series.',
-  author: 'Your Name',
+  title: 'Lynn M. Swayze',
+  description: 'Messaging Strategist + Political Theorist',
+  author: 'Lynn M. Swayze',
   url: 'https://example.com',
   /**
    * IANA time zone for post dates, e.g. 'America/New_York' or 'Asia/Taipei'. Leave undefined to use
