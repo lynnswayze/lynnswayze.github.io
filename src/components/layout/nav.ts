@@ -14,5 +14,5 @@ export const NAV_ITEMS: { key: NavKey; label: string; href: string }[] = [
   { key: 'category', label: UI.nav.categories, href: '/archive/category/' },
   { key: 'tags', label: UI.nav.tags, href: '/archive/tag/' },
   { key: 'about', label: UI.nav.about, href: '/about/' },
-  { key: 'now', label: UI.nav.about, href: '/now/' }
+  { key: 'now', label: UI.nav.now, href: '/now/' }
 ];
