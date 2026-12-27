@@ -53,7 +53,7 @@ export const FOOTER: {
   owner: SITE_CONFIG.author,
   startYear: undefined,
   license: { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' },
-  showCredit: true,
+  showCredit: false,
 };
 
 /**
@@ -64,8 +64,11 @@ export const FOOTER: {
  */
 export const ARCHIVE_THEMES: readonly { name: string; tags?: readonly string[]; categories?: readonly string[] }[] = [
   { name: 'Guides', categories: ['Guides'] },
-  { name: 'Writing', categories: ['Writing'] },
-  { name: 'Customization', categories: ['Customization'] },
+  { name: 'Essays', categories: ['Essays'] },
+  { name: 'Notes', categories: ['Notes'] },
+  { name: 'Reviews', categories: ['Reviews'] },
+  { name: 'Quotes', categories: ['Quotes'] },
+
 ];
 
 /** Tags treated as article series, in priority order. */
