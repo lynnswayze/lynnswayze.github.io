@@ -1,6 +1,3 @@
-
-
-
 # What I'm Up to Right Now
 
 I'm currently finishing my [**Bachelor of Arts in Political Science and History**](https://www.umpi.edu/academics/academic-maps/history-and-political-science-b-a-political-science/) from the University of Maine at Presque Isle. I expect to graduate Spring 2027. 
