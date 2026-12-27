@@ -16,7 +16,7 @@ export const SITE_CONFIG = {
 export const IMAGES = {
   /** Fallback social card for pages without a cover image. */
   defaultBlog: '/og-default.png',
-  defaultAvatar: '/avatar.svg',
+  defaultAvatar: '/swayze.jpg',
 } as const;
 
 // Legacy exports for backward compatibility
