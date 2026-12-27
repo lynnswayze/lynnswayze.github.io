@@ -1,7 +1,7 @@
 // Site configuration: edit this file to make the theme yours.
 export const SITE_CONFIG = {
   title: 'Lynn M. Swayze',
-  description: 'Messaging Strategist + Political Theorist',
+  description: 'Digital Garden for Strategist Lynn M. Swayze',
   author: 'Lynn M. Swayze',
   url: 'https://lynnswayze.github.io',
   /**
