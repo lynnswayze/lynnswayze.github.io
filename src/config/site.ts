@@ -78,5 +78,5 @@ export const SITE_SERIES: readonly string[] = ['Getting-Started'];
 export const ALLOWED_TAGS = {
   ideas: ['Capitalism','Socialism','Marxism','Neoliberalism','Market Fundamentalism','Postliberalism','Liberalism','Propaganda'],
   topic: ['Marketing','Ethical Growth','Political Theory', 'Philosophy','Public Policy','Note-taking','Analog','Indie-web','Typewriters','Graduate School','Language Learning'],
-  type: ['note', 'review', 'now', 'quote', 'review', 'photo', 'commentary', 'essay', 'link'],
+  type: ['note', 'review', 'now', 'quote', 'photo', 'commentary', 'essay', 'link'],
 } as const;
