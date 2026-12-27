@@ -14,6 +14,9 @@ I'm currently finishing my **Bachelor of Arts in Poligical Science and History**
 
 #### Non-Fiction: 
 
+### Current Projects: 
+- [French]: Actively advancing my French language skills through reading, listening to more advanced content, and Luca's translation method
+
 ## Get in touch
 
 The links above are the best way to reach me. 
